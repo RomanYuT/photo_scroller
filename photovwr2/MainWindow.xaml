@@ -1,0 +1,25 @@
+﻿<Window x:Class="PhotoSlider.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Photo Slider" WindowStyle="None" WindowState="Maximized"
+        Background="Black" KeyDown="MainWindow_KeyDown"
+        MouseDown="Window_MouseDown" MouseUp="Window_MouseUp">
+
+    <Grid>
+        <!-- Фон -->
+        <Image Source="pack://application:,,,/background.png" Stretch="Fill"  Panel.ZIndex="0" />
+
+        <!-- Следующее изображение -->
+        <Image x:Name="PhotoDisplayBack"
+               Stretch="Uniform"
+               HorizontalAlignment="Center"
+               VerticalAlignment="Center"
+               Visibility="Collapsed" />
+
+        <!-- Текущее изображение -->
+        <Image x:Name="PhotoDisplay"
+               Stretch="Uniform"
+               HorizontalAlignment="Center"
+               VerticalAlignment="Center" />
+    </Grid>
+</Window>
